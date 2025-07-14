@@ -119,6 +119,12 @@ button:active {
 #changeApiKey {
   background: var(--button-bg);
 }
+#changeApiKey:hover {
+  background-color: #ff00d4; 
+  cursor: pointer;
+  opacity: 0.9;
+  transition: background-color 0.3s ease, opacity 0.3s ease;
+}
 
 #removeApiKey {
   background: var(--error-color);
